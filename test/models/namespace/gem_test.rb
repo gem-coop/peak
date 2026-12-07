@@ -11,7 +11,7 @@ class Namespace::GemTest < ActiveSupport::TestCase
   end
 
   test "PURL format" do
-    assert_equal "pkg:gem/gem.coop/rubygems/oaken", gems.locate("oaken").to_purl
-    assert_equal "pkg:gem/gem.coop/gemcoop/oaken", gems.locate("@gemcoop/oaken").to_purl
+    assert_equal "pkg:gem/oaken?repository_url=https:%2F%2Fexample.com", gems.locate("oaken").to_purl
+    assert_equal "pkg:gem/oaken?repository_url=https:%2F%2Fexample.com%2F%40gemcoop", gems.locate("@gemcoop/oaken").to_purl
   end
 end

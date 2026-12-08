@@ -3,7 +3,7 @@ GEM
   specs:
     action_controller-stashed_redirects (1.0.0)
       actionpack (>= 7.0)
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.20)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -165,7 +165,7 @@ GEM
     docile (1.4.1)
     dockerfile-rails (1.7.10)
       rails (>= 3.0.0)
-    drb (2.2.3)
+    drb (2.3.0)
     erb (6.0.7)
     erubi (1.13.1)
     et-orbi (1.4.2)
@@ -821,7 +821,7 @@ DEPENDENCIES
 
 CHECKSUMS
   action_controller-stashed_redirects (1.0.0) sha256=6228393361cdaa2b1436ec403c14c6d8253bace9218b66224e0e87edb1b35813
-  action_text-trix (2.1.19) sha256=7012f59421009cf284aa651294896414d653a61a2417c9b8714c8476d2f74009
+  action_text-trix (2.1.20) sha256=c481f3feb5d34babcc3b6aab78a35e03d9b03eed3c48692f8bab5a2b1e07fc34
   actioncable (8.1.4.1) sha256=007670f7297973e94809e9f32a56624a7aa60b6e9d6696cd078064ce86d1c7fc
   actionmailbox (8.1.4.1) sha256=18b43dd842bf3a3e31b8e38b7917c21e48c128fc8b263c893481cc66ee1a8f78
   actionmailer (8.1.4.1) sha256=a7b71dedf744e48dd6751e97350634edce9a2f7beeceac332dcccb91729ad066
@@ -884,7 +884,7 @@ CHECKSUMS
   debug (1.11.1) sha256=2e0b0ac6119f2207a6f8ac7d4a73ca8eb4e440f64da0a3136c30343146e952b6
   docile (1.4.1) sha256=96159be799bfa73cdb721b840e9802126e4e03dfc26863db73647204c727f21e
   dockerfile-rails (1.7.10) sha256=04163273792ec6c6560244d32c0b44bbed705384a47b8063adcbf0d7bc8abd26
-  drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
+  drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   et-orbi (1.4.2) sha256=bb555dae668419cb24caa2a293a170e58be6d4df1e017c51f5030bdc133cd20c

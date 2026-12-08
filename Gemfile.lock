@@ -90,7 +90,7 @@ GEM
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
-    avo (4.2.11)
+    avo (4.5.7)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -106,7 +106,7 @@ GEM
       turbo_power (>= 0.6.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-icons (0.2.2)
+    avo-icons (1.3.0)
       inline_svg
     aws-eventstream (1.4.1)
     aws-partitions (1.1303.0)
@@ -181,7 +181,7 @@ GEM
     fugit (1.14.0)
       et-orbi (~> 1.4)
       raabro (~> 1.4)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
     google-protobuf (4.36.2)
       bigdecimal
@@ -250,8 +250,8 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    meta-tags (2.24.0)
-      actionpack (>= 6.0.0)
+    meta-tags (2.25.0)
+      actionpack (>= 6.1.0)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
@@ -506,7 +506,7 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (1.9.0)
-    prop_initializer (0.5.1)
+    prop_initializer (1.0.0)
       zeitwerk (>= 2.6.18)
     propshaft (1.3.2)
       actionpack (>= 7.0.0)
@@ -557,9 +557,9 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    ransack (4.4.4)
-      activerecord (>= 7.2)
-      activesupport (>= 7.2)
+    ransack (6.1.3)
+      activerecord (>= 8.1)
+      activesupport (>= 8.1)
       i18n
     rbs (4.2.0)
       logger
@@ -648,7 +648,7 @@ GEM
     unicode-emoji (4.3.0)
     uri (1.1.2)
     useragent (0.16.11)
-    view_component (4.23.0)
+    view_component (4.25.0)
       actionview (>= 7.1.0)
       activesupport (>= 7.1.0)
       prism (>= 1.0)
@@ -675,76 +675,76 @@ GEM
 GEM
   remote: https://packager.dev/avo-hq/
   specs:
-    avo-advanced_search (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-advanced_search (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-api (4.2.3)
-      avo (>= 4.2.3)
-      avo-licensing (>= 4.2.0)
-    avo-authorization (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
-    avo-collaboration (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-api (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
+    avo-authorization (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
+    avo-collaboration (4.5.1)
+      avo (>= 4.5.6)
+      avo-licensing (>= 4.5.0)
       pagy (>= 43)
       rails (>= 7.2.0)
       view_component
-    avo-custom_controls (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
-    avo-dashboards (4.2.1)
-      avo (>= 4.2.5)
-      avo-licensing (>= 4.2.1)
+    avo-custom_controls (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
+    avo-dashboards (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-dynamic_filters (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-dynamic_filters (4.5.1)
+      avo (>= 4.5.5)
+      avo-licensing (>= 4.5.0)
       ransack (>= 4.2.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-forms (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
-    avo-http_resource (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-forms (4.5.1)
+      avo (>= 4.5.6)
+      avo-licensing (>= 4.5.0)
+    avo-http_resource (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       httparty
-    avo-kanban (4.2.0)
+    avo-kanban (4.5.1)
       acts_as_list (~> 1.1)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+      avo (>= 4.5.7)
+      avo-licensing (>= 4.5.0)
       hotwire_combobox (~> 0.4.0)
-    avo-licensing (4.2.1)
-      avo (>= 4.2.3)
+    avo-licensing (4.5.0)
+      avo (>= 4.5.0)
       zeitwerk (>= 2.6.12)
-    avo-menu (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-menu (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       docile
       zeitwerk (>= 2.6.12)
-    avo-nested (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-nested (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       zeitwerk (>= 2.6.12)
-    avo-reactive_fields (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-reactive_fields (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       zeitwerk (>= 2.6.12)
-    avo-record_reordering (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-record_reordering (4.5.1)
+      avo (>= 4.5.7)
+      avo-licensing (>= 4.5.0)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-scopes (4.2.0)
-      avo (>= 4.2.0)
-      avo-licensing (>= 4.2.0)
+    avo-scopes (4.5.0)
+      avo (>= 4.5.0)
+      avo-licensing (>= 4.5.0)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
@@ -839,24 +839,24 @@ CHECKSUMS
   acts_as_list (1.2.7) sha256=f883b8d151802e688de8d836a95c0cb5c74217595078d9b35fa796caf9e9079b
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.2.11) sha256=8f169b9a09fc3f6f1b6c83b692a35b76d9675e8ef5f273d4ced517034d02494d
-  avo-advanced_search (4.2.0) sha256=a575639fa344bb5d6b532c7fd02ab487ace29968cc86ef0a916ddec1b01c310a
-  avo-api (4.2.3) sha256=54a676fb8d0d6949ce279f20dfcdf5729326c41d98a64b30376143ff3db2edce
-  avo-authorization (4.2.0) sha256=7a88f9133c9c024ae6e91bd256c3836ad4bb93e7bada4a3074d931d534685e16
-  avo-collaboration (4.2.0) sha256=45cbe88263ab8cfd02f6ef1e127cfb43c45b442f7f2c3212ff7bc61f7486c78f
-  avo-custom_controls (4.2.0) sha256=0472bc6db72644977c25a47ea22883570c1636720dbeac19ae9e11536c3dcee7
-  avo-dashboards (4.2.1) sha256=ac495bc92ccf4cae0aba7999f5fd3ebbfb086d3ec922cf90a73f5f23c5031ab3
-  avo-dynamic_filters (4.2.0) sha256=81527ccfcc6f03d59efe142fae2c7955c9751a820c636c31ab90c199700eacf0
-  avo-forms (4.2.0) sha256=479e55cf7f566769d56459ba3d42f75d8436c2d050ab04c00d6ba85ea24b530f
-  avo-http_resource (4.2.0) sha256=f099b31f14b1b9fea4c8739aa08b8b2ac50da9c0928b8e57c4c7d4175a6d7a30
-  avo-icons (0.2.2) sha256=36c3f3e5f60c314965b0569f38b970c1882e92de9ae7ae425a101d372a906d02
-  avo-kanban (4.2.0) sha256=e8b70eec3f870b383cf72e19f1a939465dd21cd7b8f12e39b17e055881e1b6f6
-  avo-licensing (4.2.1) sha256=89d8d31b06be27cabdb10de50b4b7a7a48fe0050ec5ce9f835f27db7919bfb29
-  avo-menu (4.2.0) sha256=33e39da4a97cb22fab71b9744863e12936a4c76948581271306e21b2553362ab
-  avo-nested (4.2.0) sha256=97961ab9bd6dc01d947ac68f867d98e75d1caa22fde6b382bbb2c8198ad8bb27
-  avo-reactive_fields (4.2.0) sha256=dbbf42f830561632812774d1eb866153b026efe4bc9964c77960c4f43b46d390
-  avo-record_reordering (4.2.0) sha256=f792c9e1e1a8f9311b669e7c754438c2349f5526643edb9df12a27a2acb71502
-  avo-scopes (4.2.0) sha256=63c74a15386620442301b62d54836961450040d07480947d9b2ea04fe86da722
+  avo (4.5.7) sha256=affa73479fe2dbcc8926920ed09c123c472a156053093ed1beb3dc7d1c045f23
+  avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
+  avo-api (4.5.0) sha256=dde3d6a979bb7f9a9f41b37cbe416dbea54821f83f0659742fe98ba805671ccb
+  avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
+  avo-collaboration (4.5.1) sha256=7de0c8c46f4eca691ee746812cfea5dd3515214c6e8948fffb129f67298ef621
+  avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
+  avo-dashboards (4.5.0) sha256=db4fec6dd9a8781ce6d962a91fff54c4c4091cb4aabfb577bae7043bf8af29bd
+  avo-dynamic_filters (4.5.1) sha256=a078ee6725cb818018ad23189492ff9320b9216e597808d6a0b3364193105cda
+  avo-forms (4.5.1) sha256=8bc7aac8b83369778b65898e7e37bec3023ce10692aed9c29ace5f897792fa96
+  avo-http_resource (4.5.0) sha256=6198272a60d1bc7c0300ca96baf747302d7f698a11f2e5c89337caa31081c707
+  avo-icons (1.3.0) sha256=51c454c6f618b230b12cdf7851a7f7cb984baaa3d8b117e980368e2175995415
+  avo-kanban (4.5.1) sha256=1f2f556abc5a6934c3cb3729302ebf677c6c5f1b2314ff3c15c6676d5040b413
+  avo-licensing (4.5.0) sha256=40af4dd75d90c3ecd2b88a46383f638ed43c853b2a66e1e8955250ecb80611b8
+  avo-menu (4.5.0) sha256=8432fae54ab661cf6a7fceb13ae411bec1f28e788e38b2151e89ff6f881071a2
+  avo-nested (4.5.0) sha256=a927c14ac87eea2223e2f52c62069207763f97feddcf9563411a02384e2f2676
+  avo-reactive_fields (4.5.0) sha256=a9b2a6d34b03e58b758169338a6e6a868539810ece2fcdbbb9e226f265b66e0e
+  avo-record_reordering (4.5.1) sha256=85232330d86db61eadf6899efbce1eb2dd79939aed916b9fc7ea82c7fb74aae5
+  avo-scopes (4.5.0) sha256=57042b5fd502fb280d64fa05ae4192487a4146053384293c54f7572aca3c1543
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
   aws-partitions (1.1303.0) sha256=4debb9488e514ab87ee68cf55184cb8db9bd0256668883c3fe6e8bb76f32929c
   aws-sdk-core (3.265.0) sha256=6e2910a8d9d4ff155351e5bed6b19f97edf7d01fcd7bf5bc524bd36695fdbc1a
@@ -892,7 +892,7 @@ CHECKSUMS
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
   faraday-retry (2.4.0) sha256=7b79c48fb7e56526faf247b12d94a680071ff40c9fda7cf1ec1549439ad11ebe
   fugit (1.14.0) sha256=e311a9cc85a54bb67649df45060e721282a1e2c8ebad40e41874a3a7d576f37e
-  globalid (1.4.0) sha256=037f12fbf1d9d7a014d501c2d5c77356fd4ddd96d7a7991d6700bba96706f427
+  globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
   google-protobuf (4.36.2) sha256=2f8daff50ae14aad36ab0ccdcf284065fa71d726c444efe114e6db82ffe62494
   google-protobuf (4.36.2-aarch64-linux-gnu) sha256=c3279ec6eaa59f6ed6276eda2a33cffb4306471183ab79a332e698b8564f5169
   google-protobuf (4.36.2-aarch64-linux-musl) sha256=0772c9dde1e6dce9a6b44d1d35c28c29adee99d9bd6aff5e21840daeb22161ce
@@ -921,7 +921,7 @@ CHECKSUMS
   mail (2.9.1) sha256=06574eca475253d6c18145dd70af80d0eb970182d55053497c5f4d797ea160e8
   marcel (1.2.1) sha256=1678e9360e32f9eafa917c80029e2f6d10b2715c66a4b87b6d0da9b9cd1f859f
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
-  meta-tags (2.24.0) sha256=3a8a7a1059a3f223d08f5364b9ffac6dd2bbbbbe9cbaf1f466d234d4c43f8ab6
+  meta-tags (2.25.0) sha256=4abddb8e45ef0112135db56c79e86bb9955a7ffdbd4fca8f5092c7733bedf901
   mini_mime (1.1.5) sha256=8681b7e2e4215f2a159f9400b5816d85e9d8c6c6b491e96a12797e798f8bccef
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
@@ -1017,7 +1017,7 @@ CHECKSUMS
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prism (1.9.0) sha256=7b530c6a9f92c24300014919c9dcbc055bf4cdf51ec30aed099b06cd6674ef85
-  prop_initializer (0.5.1) sha256=e34f4b298678b81517534d83574a9f2fde844201af3f157fda9e427c6b29ab0e
+  prop_initializer (1.0.0) sha256=2b0b560e944e22338946fcc198c1c069b17f7ab06e5cb754af7a3b56de5969ef
   propshaft (1.3.2) sha256=1d56a3e56a92c21bfc29caf07406b5386b00d4c47ddf357cf989a5a234b1389e
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
   puma (8.1.4) sha256=71859def3f0e055cd10307b608eb629b58d318b38af2e6fbb3aa6f8846c4b912
@@ -1033,7 +1033,7 @@ CHECKSUMS
   railties (8.1.4.1) sha256=ff2ef4b5a62cbc89811f88be11c776e2ed71b14dd012eae6a494d37994aa9782
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  ransack (4.4.4) sha256=f559984eb5714c9834190bc3dc4286f0d4351a21cc10696860c53bce979c7a24
+  ransack (6.1.3) sha256=6bf2bef444a2498c1e919c131e0c957fb0ad924ea8f4cf940c940f025e110d93
   rbs (4.2.0) sha256=51f7b886dcc05bc09e10b901daa6a81829f6adc03101d6ca9ea4aac6103e0674
   rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
   redis (6.0.0) sha256=de71c10edd106986b759ec7ecdd08b63b9c0ee7414a0d0c1da73d31ba2bccda6
@@ -1067,7 +1067,7 @@ CHECKSUMS
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   uri (1.1.2) sha256=89292e98eabbef6248b0a0ed5e7e398e152f83f17560023a6d94a7f492b169fb
   useragent (0.16.11) sha256=700e6413ad4bb954bb63547fa098dddf7b0ebe75b40cc6f93b8d54255b173844
-  view_component (4.23.0) sha256=2bcb6fe6251edaec534d4aefc5f735096a8393c3b9b627f6de59fbc859858a01
+  view_component (4.25.0) sha256=c6acf5d257dded3c9afc3b3c4d10c92e06ec1ba42d382028d1f30e3efc41b1f5
   warden (1.2.9) sha256=46684f885d35a69dbb883deabf85a222c8e427a957804719e143005df7a1efd0
   web-console (4.3.0) sha256=e13b71301cdfc2093f155b5aa3a622db80b4672d1f2f713119cc7ec7ac6a6da4
   webmock (3.34.0) sha256=72eed29dc8c00148d592acaedaaa6b869e2e397de57dfc8602b84aa834f46b33

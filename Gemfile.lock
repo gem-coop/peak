@@ -687,9 +687,9 @@ GEM
     avo-authorization (4.5.0)
       avo (>= 4.5.0)
       avo-licensing (>= 4.5.0)
-    avo-collaboration (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-collaboration (4.4.0)
+      avo (>= 4.4.0)
+      avo-licensing (>= 4.4.0)
       pagy (>= 43)
       rails (>= 7.2.0)
       view_component
@@ -768,7 +768,7 @@ DEPENDENCIES
   avo-advanced_search (~> 4.2)!
   avo-api (~> 4.2)!
   avo-authorization (~> 4.2)!
-  avo-collaboration (~> 4.2, < 4.5.1)!
+  avo-collaboration (~> 4.2, < 4.5)!
   avo-custom_controls (~> 4.2)!
   avo-dashboards (~> 4.2)!
   avo-dynamic_filters (~> 4.2)!
@@ -843,7 +843,7 @@ CHECKSUMS
   avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
   avo-api (4.5.0) sha256=dde3d6a979bb7f9a9f41b37cbe416dbea54821f83f0659742fe98ba805671ccb
   avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
-  avo-collaboration (4.5.0) sha256=1599cd27ed8ea371a25ad7bb694cff9e8ef7f88a2c2e738c976a867680239797
+  avo-collaboration (4.4.0) sha256=6d6c1f06270c580e39aad520f7273247622859500f276862f0e0657e9a312016
   avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
   avo-dashboards (4.5.0) sha256=db4fec6dd9a8781ce6d962a91fff54c4c4091cb4aabfb577bae7043bf8af29bd
   avo-dynamic_filters (4.5.1) sha256=a078ee6725cb818018ad23189492ff9320b9216e597808d6a0b3364193105cda

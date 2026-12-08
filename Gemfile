@@ -61,7 +61,7 @@ group :avo, optional: true do
     gem "avo-advanced_search", "~> 4.2"
     gem "avo-api", "~> 4.2"
     gem "avo-authorization", "~> 4.2"
-    gem "avo-collaboration", "~> 4.2"
+    gem "avo-collaboration", "~> 4.2", "< 4.5.1" # 4.5.1 deadlocks Zeitwerk during eager load
     gem "avo-custom_controls", "~> 4.2"
     gem "avo-dashboards", "~> 4.2"
     gem "avo-dynamic_filters", "~> 4.2"

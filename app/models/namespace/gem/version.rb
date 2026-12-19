@@ -65,8 +65,11 @@ class Namespace::Gem::Version < ApplicationRecord
 
   # Ref: https://github.com/package-url/purl-spec
   def to_purl
-    "#{gem.to_purl}@#{ref.delete_suffix(platform.key)}".tap do
-      _1 << "?platform=#{platform.key}" unless platform.pure?
+    if platform.pure?
+      gem.to_purl(version: ref)
+    else
+      version_number = ref.delete_suffix("-#{platform.key}")
+      gem.to_purl(version: version_number, platform: platform.key)
     end
   end
 

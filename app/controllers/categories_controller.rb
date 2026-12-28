@@ -11,7 +11,7 @@ class CategoriesController < Public::BaseController
     @versions = set_stable_index(:@rubygems).versions.for(@category.projects)
     fresh_when @versions, public: true
 
-    @versions = @versions.pure.as_byline.distinct_on_gem.order(ref: :desc)
+    @versions = @versions.as_byline.distinct_on_gem.pure_first.order(ref: :desc)
   end
 
   private

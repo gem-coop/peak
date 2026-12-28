@@ -32,6 +32,16 @@ class CategoriesControllerTest < ActionDispatch::IntegrationTest
     assert_dom "section span", "None."
   end
 
+  test "get show with platform variant versions only" do
+    gems = namespaces.rubygems.gems.where(name: :activesupport)
+    Namespace::Gem::Version.where(gem: gems).update_all platform_id: Peak::Platform.ids_from("java").first
+    gems.update_all name: :active_flag
+
+    get category_path("Active_Record_Bit_Fields")
+    assert_response :success
+    assert_dom "article h4", "active_flag"
+  end
+
   test "get show empty" do
     get category_path("Active_Record_Bit_Fields")
     assert_response :success

@@ -12,6 +12,7 @@ class Peak::Platform < ApplicationRecord
   end
 
   scope :pure, -> { ruby }
+  scope :pure_first, -> { order(arel_table[:name].eq("ruby") => :desc) }
   def pure? = ruby?
 
   scope :precompile_targeted, -> { where(precompile_target: true) }

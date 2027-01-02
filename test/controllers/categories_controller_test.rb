@@ -23,7 +23,7 @@ class CategoriesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "get show" do
-    namespaces.rubygems.gems.where(name: :activesupport).update_all name: :active_flag
+    gems.locate("@rubygems/activesupport").update! name: :active_flag
 
     get category_path("Active_Record_Bit_Fields")
     assert_response :success
@@ -33,13 +33,14 @@ class CategoriesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "get show with platform variant versions only" do
-    gems = namespaces.rubygems.gems.where(name: :activesupport)
-    Namespace::Gem::Version.where(gem: gems).update_all platform_id: Peak::Platform.ids_from("java").first
-    gems.update_all name: :active_flag
+    gem = gems.locate("@rubygems/activesupport").tap { _1.update! name: :active_flag }
+    gem.versions.pure.update_all platform_id: Peak::Platform.java.pick(:id)
 
     get category_path("Active_Record_Bit_Fields")
     assert_response :success
+    assert_dom "a[href='https://ruby-toolbox.com/categories/Active_Record_Bit_Fields']"
     assert_dom "article h4", "active_flag"
+    assert_dom "section span", "None."
   end
 
   test "get show empty" do

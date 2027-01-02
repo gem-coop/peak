@@ -39,8 +39,8 @@ class Namespace::Gem::Version < ApplicationRecord
   scope :missing_precompiles, -> { has_extensions.joins(:platform).merge(Peak::Platform.precompile_targeted) }
   scope :has_extensions, -> { where(has_extensions: true) }
   scope :pure, -> { joins(:platform).merge(Peak::Platform.pure) }
+
   # Platform variants are noise next to a pure ruby release, but all there is for e.g. java-only gems
-  def self.preferred = pure.exists? ? pure : all
   scope :pure_first, -> { joins(:platform).merge(Peak::Platform.pure_first) }
 
   def self.checksum = Digest::MD5.hexdigest(lines)

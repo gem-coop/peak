@@ -8,7 +8,7 @@ class Namespaces::Gems::ProfilesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "get show with platform variant versions only" do
-    gems.peak.versions.update_all platform_id: Peak::Platform.ids_from("java").first
+    gems.peak.versions.update_all platform_id: Peak::Platform.java.pick(:id)
 
     get namespace_gem_url(namespaces.gemcoop, gems.peak, index: nil)
     assert_response :success

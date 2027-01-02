@@ -5,9 +5,8 @@ class Namespaces::Gems::ProfilesController < ApplicationController
     @gem = @index.gems.named(params[:id])
     set_breadcrumb_trail @index.namespace, @gem
 
-    versions = @gem.versions.preferred
-    @latest = versions.latest_by_ref
-    @versions = versions.as_byline.latest_first.limit(20)
+    @latest = @gem.versions.pure_first.latest_by_ref
+    @versions = @gem.versions.as_byline.pure_first.latest_first.limit(20)
   end
 
   private

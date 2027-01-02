@@ -5,6 +5,7 @@ Peak::Platform.ids_from [
   "arm-linux-gnueabihf",
   "arm64-darwin",
   "arm64-linux",
+  "java",
   "universal-darwin",
   "universal-darwin-22",
 ]

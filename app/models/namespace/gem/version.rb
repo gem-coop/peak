@@ -40,6 +40,9 @@ class Namespace::Gem::Version < ApplicationRecord
   scope :has_extensions, -> { where(has_extensions: true) }
   scope :pure, -> { joins(:platform).merge(Peak::Platform.pure) }
 
+  # Platform variants are noise next to a pure ruby release, but all there is for e.g. java-only gems
+  scope :pure_first, -> { joins(:platform).merge(Peak::Platform.pure_first) }
+
   def self.checksum = Digest::MD5.hexdigest(lines)
   def self.lines = pick(Arel.sql("string_agg(namespace_gem_versions.line, '' ORDER BY namespace_gem_versions.published_at, namespace_gem_versions.ref)"))
   def self.refs = order(:published_at, :ref).pluck(:ref)
